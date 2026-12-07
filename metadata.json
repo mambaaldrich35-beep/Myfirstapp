@@ -1,0 +1,6 @@
+{
+  "name": "EcoHub Mindoro",
+  "description": "Community Waste Management and Environmental Protection System for Oriental Mindoro.",
+  "requestFramePermissions": ["camera", "geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
